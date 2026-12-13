@@ -1,0 +1,107 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter / temp
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor settings (local only)
+# =========================
+.vscode/
+.idea/
+.spyproject/
+.spyderproject/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+.ai/
+# =========================
+# Data (KEEP structure, ignore contents)
+# =========================
+/data/*
+!/data/instances
+!/data/instances_due_dates/
+/data/instances_due_dates/*
+!/data/instances_due_dates/BK*_due_date.csv
+!/data/instances_due_dates/BM*_due_date.csv
+!/data/instances_due_dates/inst_*_due_date.csv
+!/data/.gitkeep
+!/data/instances/benchmark_instances 
+!/data/instances_new
+!/data/instances_due_dates/
+!/data/instances_due_dates/BK*_due_date.csv
+!/data/instances_due_dates/BM*_due_date.cs
+
+
+# Exclude industrial datasets
+/data/instances_due_dates/dataset*
+
+!/data/README.md
+
+#=========================
+# Results / outputs
+# =========================
+/results/*
+!/results/.gitkeep
+# =========================
+# Legacy code
+# =========================
+src/data_processing/list_to_pickle.py
+src/data_processing/old/
+
+# =========================
+# Backup files
+# =========================
+*_backup.py
+*_backup_*.py
+# =========================
+# Logs / temp files
+# =========================
+*.log
+*.tmp
+*.bak
+
+# =========================
+# Large files (optional safety)
+# =========================
+*.csv
+*.xlsx
+*.parquet
+*.feather
+*.pdf
+
+# Spyder
+.spyproject/
+
+# Include approved synthetic due-date datasets
+!/data/instances_due_dates/
+/data/instances_due_dates/*
+!/data/instances_due_dates/BK*_due_date.csv
+!/data/instances_due_dates/BM*_due_date.csv
+!/data/instances_due_dates/inst_*_due_date.csv
